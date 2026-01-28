@@ -1,0 +1,42 @@
+[
+  {
+    "nombre": "Admin_Local",
+    "email": "admin.qa@happy.com",
+    "password": "1j.m46j7EfJG-Xq4",
+    "rol": "Admin",
+    "ambiente": "QA",
+    "permisos": ["all"]
+  },
+  {
+    "nombre": "Pedro_Repartidor",
+    "email": "pedro.moto@happy.com",
+    "password": "zKeFoYHA5L8Sm81-",
+    "rol": "Repartidor",
+    "vehiculo": "Moto Honda",
+    "ambiente": "QA"
+  },
+  {
+    "nombre": "Rosalba_Gutierrez",
+    "email": "rosalba.gutierrez@happy.com",
+    "password": "rqzt3dY4kBlMX8Lc",
+    "rol": "Cliente",
+    "ambiente": "QA",
+    "preferencias": {"notificaciones": true}
+  },
+  {
+    "nombre": "Dev_Tester",
+    "email": "dev@happy.com",
+    "password": "APG1nJ6Fdtvb_qCZ",
+    "rol": "Admin",
+    "ambiente": "DEV",
+    "notas": "Usuario para pruebas de desarrollo"
+  },
+  {
+    "nombre": "Prod_Viewer",
+    "email": "prod.read@happy.com",
+    "password": "PetW8EMXUnyyjhDt",
+    "rol": "Cliente",
+    "ambiente": "PROD",
+    "permisos": ["read_only"]
+  }
+]
